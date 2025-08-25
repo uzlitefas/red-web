@@ -17,32 +17,32 @@ const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center space-x-2">
-            <Code2 className="h-8 w-8 text-blue-500" />
-            <span className="text-2xl font-bold">IT Center</span>
+            <Code2 className="h-8 w-8 text-red-500" />
+            <span className="text-2xl font-bold">Scripter</span>
           </div>
 
           <nav className="hidden md:flex items-center space-x-8">
             <a
               href="#home"
-              className="text-foreground/80 hover:text-blue-500 transition-colors duration-200 font-medium"
+              className="text-foreground/80 hover:text-red-500 transition-colors duration-200 font-medium"
             >
               {t("nav.home")}
             </a>
             <a
               href="#courses"
-              className="text-foreground/80 hover:text-blue-500 transition-colors duration-200 font-medium"
+              className="text-foreground/80 hover:text-red-500 transition-colors duration-200 font-medium"
             >
               {t("nav.courses")}
             </a>
             <a
               href="#about"
-              className="text-foreground/80 hover:text-blue-500 transition-colors duration-200 font-medium"
+              className="text-foreground/80 hover:text-red-500 transition-colors duration-200 font-medium"
             >
               {t("nav.about")}
             </a>
             <a
               href="#contact"
-              className="text-foreground/80 hover:text-blue-500 transition-colors duration-200 font-medium"
+              className="text-foreground/80 hover:text-red-500 transition-colors duration-200 font-medium"
             >
               {t("nav.contact")}
             </a>
@@ -55,7 +55,7 @@ const Navbar: React.FC = () => {
           <div className="md:hidden">
             <button
               onClick={toggleMenu}
-              className="text-foreground/80 hover:text-blue-500 transition-colors duration-200"
+              className="text-foreground/80 hover:text-red-500 transition-colors duration-200"
             >
               {isMenuOpen ? (
                 <X className="h-6 w-6" />
@@ -72,28 +72,28 @@ const Navbar: React.FC = () => {
               <a
                 href="#home"
                 onClick={toggleMenu}
-                className="block px-3 py-2 text-foreground/80 hover:text-blue-500 hover:bg-accent rounded-md transition-colors duration-200"
+                className="block px-3 py-2 text-foreground/80 hover:text-red-500 hover:bg-accent rounded-md transition-colors duration-200"
               >
                 {t("nav.home")}
               </a>
               <a
                 href="#courses"
                 onClick={toggleMenu}
-                className="block px-3 py-2 text-foreground/80 hover:text-blue-500 hover:bg-accent rounded-md transition-colors duration-200"
+                className="block px-3 py-2 text-foreground/80 hover:text-red-500 hover:bg-accent rounded-md transition-colors duration-200"
               >
                 {t("nav.courses")}
               </a>
               <a
                 href="#about"
                 onClick={toggleMenu}
-                className="block px-3 py-2 text-foreground/80 hover:text-blue-500 hover:bg-accent rounded-md transition-colors duration-200"
+                className="block px-3 py-2 text-foreground/80 hover:text-red-500 hover:bg-accent rounded-md transition-colors duration-200"
               >
                 {t("nav.about")}
               </a>
               <a
                 href="#contact"
                 onClick={toggleMenu}
-                className="block px-3 py-2 text-foreground/80 hover:text-blue-500 hover:bg-accent rounded-md transition-colors duration-200"
+                className="block px-3 py-2 text-foreground/80 hover:text-red-500 hover:bg-accent rounded-md transition-colors duration-200"
               >
                 {t("nav.contact")}
               </a>

@@ -5,7 +5,7 @@ const About: React.FC = () => {
   return (
     <section
       id="about"
-      className="py-20 bg-gradient-to-b from-blue-500/20 to-background/50"
+      className="py-20 bg-gradient-to-b from-red-500/20 to-background/50"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
@@ -25,7 +25,7 @@ const About: React.FC = () => {
               className="bg-background rounded-2xl p-6 text-center shadow-lg hover:shadow-xl transition-shadow duration-300"
             >
               <div className="flex justify-center mb-4">
-                <Icon className="w-8 h-8 text-blue-600" />
+                <Icon className="w-8 h-8 text-red-600" />
               </div>
               <div className="text-3xl font-bold text-foreground/90 mb-2">
                 {number}
@@ -50,7 +50,7 @@ const About: React.FC = () => {
             <div className="space-y-6">
               {features.map((feature, index) => (
                 <div key={index} className="flex gap-4">
-                  <div className="flex-shrink-0 w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center mt-1">
+                  <div className="flex-shrink-0 w-6 h-6 bg-red-600 rounded-full flex items-center justify-center mt-1">
                     <div className="w-2 h-2 bg-background rounded-full"></div>
                   </div>
                   <div>
@@ -86,7 +86,7 @@ const About: React.FC = () => {
                 </p>
               </div>
 
-              <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg p-4 text-white">
+              <div className="bg-gradient-to-r from-red-600 to-orange-600 rounded-lg p-4 text-white">
                 <p className="font-semibold">
                   "Har bir o'quvchi bizning g'ururimiz!"
                 </p>

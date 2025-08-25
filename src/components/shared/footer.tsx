@@ -18,7 +18,7 @@ const Footer: React.FC = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center space-x-2 mb-6">
-              <Code2 className="h-8 w-8 text-blue-400" />
+              <Code2 className="h-8 w-8 text-red-400" />
               <span className="text-2xl font-bold">Togaragim</span>
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
@@ -28,25 +28,25 @@ const Footer: React.FC = () => {
             <div className="flex space-x-4">
               <a
                 href="#"
-                className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                className="text-gray-300 hover:text-red-400 transition-colors duration-200"
               >
                 <Facebook className="h-6 w-6" />
               </a>
               <a
                 href="#"
-                className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                className="text-gray-300 hover:text-red-400 transition-colors duration-200"
               >
                 <Instagram className="h-6 w-6" />
               </a>
               <a
                 href="#"
-                className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                className="text-gray-300 hover:text-red-400 transition-colors duration-200"
               >
                 <Linkedin className="h-6 w-6" />
               </a>
               <a
                 href="#"
-                className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                className="text-gray-300 hover:text-red-400 transition-colors duration-200"
               >
                 <Youtube className="h-6 w-6" />
               </a>
@@ -60,7 +60,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#home"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Bosh sahifa
                 </a>
@@ -68,7 +68,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#courses"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Kurslar
                 </a>
@@ -76,7 +76,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#about"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Biz haqimizda
                 </a>
@@ -84,7 +84,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Blog
                 </a>
@@ -92,7 +92,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Portfolio
                 </a>
@@ -107,7 +107,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Frontend Development
                 </a>
@@ -115,7 +115,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Backend Development
                 </a>
@@ -123,7 +123,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Full Stack Development
                 </a>
@@ -131,7 +131,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   React.js
                 </a>
@@ -139,7 +139,7 @@ const Footer: React.FC = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-300 hover:text-blue-400 transition-colors duration-200"
+                  className="text-gray-300 hover:text-red-400 transition-colors duration-200"
                 >
                   Node.js
                 </a>
@@ -151,7 +151,7 @@ const Footer: React.FC = () => {
             <h3 className="text-xl font-semibold mb-6">Aloqa ma'lumotlari</h3>
             <div className="space-y-4">
               <div className="flex items-start space-x-3">
-                <MapPin className="h-5 w-5 text-blue-400 mt-1 flex-shrink-0" />
+                <MapPin className="h-5 w-5 text-red-400 mt-1 flex-shrink-0" />
                 <div>
                   <p className="text-gray-300">
                     Zaribdor, It Center
@@ -162,7 +162,7 @@ const Footer: React.FC = () => {
               </div>
 
               <div className="flex items-center space-x-3">
-                <Phone className="h-5 w-5 text-blue-400 flex-shrink-0" />
+                <Phone className="h-5 w-5 text-red-400 flex-shrink-0" />
                 <div>
                   <p className="text-gray-300">+998 (90) 999-99-99</p>
                   <p className="text-gray-300">+998 (90) 111-11-11</p>
@@ -170,7 +170,7 @@ const Footer: React.FC = () => {
               </div>
 
               <div className="flex items-center space-x-3">
-                <Mail className="h-5 w-5 text-blue-400 flex-shrink-0" />
+                <Mail className="h-5 w-5 text-red-400 flex-shrink-0" />
                 <div>
                   <p className="text-gray-300">info@itCenter.uz</p>
                   <p className="text-gray-300">support@itCenter.uz</p>
@@ -178,7 +178,7 @@ const Footer: React.FC = () => {
               </div>
 
               <div className="mt-6 p-4 bg-gray-800 rounded-lg">
-                <h4 className="font-semibold mb-2 text-blue-400">Ish vaqti:</h4>
+                <h4 className="font-semibold mb-2 text-red-400">Ish vaqti:</h4>
                 <p className="text-sm text-gray-300">
                   Dushanba - Juma: 04:00 - 19:00
                   <br />
@@ -199,19 +199,19 @@ const Footer: React.FC = () => {
             <div className="flex space-x-6 mt-4 md:mt-0">
               <a
                 href="#"
-                className="text-gray-400 hover:text-blue-400 text-sm transition-colors duration-200"
+                className="text-gray-400 hover:text-red-400 text-sm transition-colors duration-200"
               >
                 Maxfiylik siyosati
               </a>
               <a
                 href="#"
-                className="text-gray-400 hover:text-blue-400 text-sm transition-colors duration-200"
+                className="text-gray-400 hover:text-red-400 text-sm transition-colors duration-200"
               >
                 Foydalanish shartlari
               </a>
               <a
                 href="#"
-                className="text-gray-400 hover:text-blue-400 text-sm transition-colors duration-200"
+                className="text-gray-400 hover:text-red-400 text-sm transition-colors duration-200"
               >
                 Yordam
               </a>

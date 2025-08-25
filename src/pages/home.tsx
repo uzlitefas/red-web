@@ -1,14 +1,14 @@
 import About from "@/components/about/about";
-import Courses from "@/components/courses/courses";
 import Hero from "@/components/hero/hero";
 import Footer from "@/components/shared/footer";
 import Testimonials from "@/components/testimonials/testimonials";
+import TechTabsWithVideo from "@/components/tech/tech";
 
 const Home = () => {
   return (
     <div>
       <Hero />
-      <Courses />
+      <TechTabsWithVideo />
       <About />
       <Testimonials />
       <Footer />

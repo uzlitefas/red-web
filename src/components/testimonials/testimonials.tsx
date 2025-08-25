@@ -23,7 +23,7 @@ const Testimonials: React.FC = () => {
             >
               <div className="">
                 <div className="flex items-center mb-6">
-                  <Quote className="h-8 w-8 text-blue-600 opacity-50" />
+                  <Quote className="h-8 w-8 text-red-600 opacity-50" />
                 </div>
 
                 <p className="text-foreground/60 mb-6 leading-relaxed text-lg">
